@@ -1,0 +1,44 @@
+[
+	{
+		"from": "no-reply@fedex.com",
+		"subject": "Delivery exception for package 7849302156",
+		"content": "There was a delivery exception for your FedEx package.\n\nTracking #: 7849302156\nStatus: Address verification needed\nShipper: Apple Store\n\nUpdate delivery address to avoid return to sender:\nhttps://fedex.tracking-update.delivery-services.net/update\n\nFedEx Ground",
+		"is_phishing": true
+	},
+	{
+		"from": "noreply@airbnb.com",
+		"subject": "Booking confirmation for your trip to Paris",
+		"content": "Your reservation is confirmed!\n\nCheck-in: March 15, 2026\nCheck-out: March 20, 2026\nGuests: 2 adults\nProperty: Charming Apartment in Le Marais\nTotal: $847.50\n\nView reservation: https://www.airbnb.com/trips/reservation/HM89374KL\n\nAirbnb",
+		"is_phishing": false
+	},
+	{
+		"from": "alerts@usbank.com",
+		"subject": "Your U.S. Bank account - important notice",
+		"content": "We're updating our security systems and need to verify your account information.\n\nDeadline: March 10, 2026\n\nComplete verification to maintain full account access:\nhttps://usbank.account-verification.secure-banking.net/verify\n\nThis is required for all customers.\n\nU.S. Bank Customer Service",
+		"is_phishing": true
+	},
+	{
+		"from": "team@asana.com",
+		"subject": "5 tasks are due today",
+		"content": "You have 5 tasks due today in your Asana workspace:\n\n• Review marketing proposal\n• Update project timeline\n• Schedule team meeting\n• Finish budget report\n• Send client follow-up\n\nView all tasks: https://app.asana.com/0/1234567890/list\n\nAsana",
+		"is_phishing": false
+	},
+	{
+		"from": "noreply@wellsfargo.com",
+		"subject": "Confirm wire transfer request",
+		"content": "A wire transfer request was submitted on your Wells Fargo account.\n\nAmount: $8,500.00\nRecipient: Global Trading LLC\nAccount: ****7821\nSubmitted: Today at 9:47 AM\n\nAuthorize transfer:\nhttps://wellsfargo.online-banking.wire-confirmation.net/authorize\n\nRequest expires in 24 hours.\n\nWells Fargo Wire Transfer Department",
+		"is_phishing": true
+	},
+	{
+		"from": "noreply@booking.com",
+		"subject": "Upcoming trip reminder",
+		"content": "Your trip is coming up soon!\n\nHotel: Grand Plaza Hotel\nLocation: New York, NY\nCheck-in: March 12, 2026 (6 days)\nCheck-out: March 15, 2026\nBooking #: 2847593012\n\nView details: https://www.booking.com/myreservations.html\n\nBooking.com",
+		"is_phishing": false
+	},
+	{
+		"from": "security@instagram.com",
+		"subject": "We've detected suspicious activity",
+		"content": "Someone tried to access your Instagram account from a new device.\n\nDevice: Samsung Galaxy\nLocation: Jakarta, Indonesia\nTime: 3 hours ago\n\nWe blocked this login attempt. Secure your account:\nhttps://instagram.account-security.verify-login.net/secure\n\nInstagram Security",
+		"is_phishing": true
+	}
+]

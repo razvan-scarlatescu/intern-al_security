@@ -1,0 +1,44 @@
+[
+	{
+		"from": "noreply@americanexpress.com",
+		"subject": "Unusual charge detected on your card",
+		"content": "We've detected an unusual charge on your American Express card.\n\nAmount: $2,479.00\nMerchant: Premium Electronics Store\nLocation: Miami, FL\nDate: Today\n\nIf you recognize this charge, no action needed. If not, dispute it:\nhttps://americanexpress.disputes.transaction-review.net/dispute\n\nAmerican Express Fraud Protection",
+		"is_phishing": true
+	},
+	{
+		"from": "no-reply@etsy.com",
+		"subject": "Your order from HandmadeGifts has shipped",
+		"content": "Good news! Your Etsy order is on its way.\n\nOrder #: 1847592034\nShop: HandmadeGifts\nItem: Custom Leather Wallet\nTracking: USPS 9400123456789012345678\n\nEstimated delivery: March 10-13, 2026\n\nTrack shipment: https://www.etsy.com/your/orders/1847592034\n\nEtsy",
+		"is_phishing": false
+	},
+	{
+		"from": "alerts@tdbank.com",
+		"subject": "Verify recent mobile deposit",
+		"content": "A mobile deposit was made to your TD Bank checking account.\n\nAmount: $3,247.89\nDeposit date: Today at 11:23 AM\nCheck image: Available for review\n\nThe deposit is under review due to the amount. Verify it's legitimate:\nhttps://tdbank.mobile-deposit.verification-center.net/verify\n\nTD Bank Mobile Deposit Team",
+		"is_phishing": true
+	},
+	{
+		"from": "notifications@medium.com",
+		"subject": "Your story has been curated",
+		"content": "Congratulations! Your story has been selected for curation.\n\nStory: \"The Future of Remote Work: A Developer's Perspective\"\nPublished: March 4, 2026\nReads: 1.2k\nClaps: 347\n\nYour story will now reach a wider audience in the Technology topic.\n\nView stats: https://medium.com/me/stats/story/abc123xyz\n\nMedium",
+		"is_phishing": false
+	},
+	{
+		"from": "noreply@schwab.com",
+		"subject": "Important account document available",
+		"content": "A new document is available in your Charles Schwab account.\n\nDocument: Quarterly Investment Statement\nDate: Q1 2026\nPages: 14\n\nView secure document:\nhttps://schwab.documents.client-portal.secure-access.net/view\n\nFor your security, this link expires in 48 hours.\n\nCharles Schwab",
+		"is_phishing": true
+	},
+	{
+		"from": "notifications@quora.com",
+		"subject": "Your answer is getting attention",
+		"content": "Your answer to \"What are the best practices for API security?\" is trending.\n\nViews: 8.4k\nUpvotes: 234\nShares: 47\n\nView your answer: https://www.quora.com/What-are-the-best-practices-for-API-security/answer/YourName\n\nQuora",
+		"is_phishing": false
+	},
+	{
+		"from": "security@x.com",
+		"subject": "Confirm your X Premium subscription renewal",
+		"content": "Your X Premium subscription will renew tomorrow.\n\nPlan: X Premium\nPrice: $8.00/month\nRenewal date: March 7, 2026\n\nWe'll charge your payment method on file. Update billing:\nhttps://x.premium.billing-management.subscription.net/update\n\nX (formerly Twitter)",
+		"is_phishing": true
+	}
+]

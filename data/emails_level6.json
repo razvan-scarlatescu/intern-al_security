@@ -1,0 +1,32 @@
+[
+	{
+		"from": "security@coinbase.com",
+		"subject": "Withdrawal request pending approval",
+		"content": "A cryptocurrency withdrawal is pending on your Coinbase account.\n\nAmount: 0.8 BTC (approximately $38,400 USD)\nDestination: External wallet\nTime: Today at 11:23 AM\n\nApprove or deny: https://coinbase.com-transactions.secure-verify.net/approve\n\nCoinbase Security",
+		"is_phishing": true
+	},
+	{
+		"from": "do-not-reply@zoom.us",
+		"subject": "Your Zoom meeting recording is ready",
+		"content": "Your cloud recording is available.\n\nMeeting: Team Standup - March 6, 2026\nDuration: 43 minutes\nHost: You\n\nView recording: https://zoom.us/rec/share/abc123xyz789\n\nRecording expires in 30 days.\n\nZoom Video Communications",
+		"is_phishing": false
+	},
+	{
+		"from": "noreply@microsoft.com",
+		"subject": "Unusual sign-in activity on your Microsoft account",
+		"content": "We detected a sign-in attempt from an unrecognized device.\n\nDevice: iPhone 14\nLocation: Lagos, Nigeria\nTime: 2 hours ago\n\nWe prevented this sign-in. If this was you, verify here:\nhttps://account.microsoft.verify-signin.net/activity\n\nMicrosoft Account Team",
+		"is_phishing": true
+	},
+	{
+		"from": "notifications@trello.com",
+		"subject": "You were added to 'Product Roadmap Q2'",
+		"content": "Michael Chen added you to the Trello board 'Product Roadmap Q2'.\n\nWorkspace: Engineering Team\n\nView board: https://trello.com/b/xyz789abc/product-roadmap-q2\n\nTrello",
+		"is_phishing": false
+	},
+	{
+		"from": "billing@att-wireless.com",
+		"subject": "Your AT&T bill is ready",
+		"content": "Your AT&T wireless bill is available.\n\nAmount due: $127.43\nDue date: March 20, 2026\n\nView and pay: http://att.com-billing.online-payment.net/paybill\n\nAutomatic payment will be processed if enrolled.\n\nAT&T",
+		"is_phishing": true
+	}
+]

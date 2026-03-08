@@ -1,0 +1,38 @@
+[
+	{
+		"from": "noreply@chase.com",
+		"subject": "Unusual transaction alert",
+		"content": "We noticed unusual activity on your Chase checking account.\n\nTransaction: $2,150.00 wire transfer\nRecipient: International Wire - Philippines\nStatus: Pending review\n\nIf you authorized this, confirm here:\nhttps://chase.secure-banking.verification.net/confirm-wire\n\nWe'll automatically block it in 3 hours if not confirmed.\n\nChase Fraud Prevention",
+		"is_phishing": true
+	},
+	{
+		"from": "team@notion.so",
+		"subject": "Your workspace export is ready",
+		"content": "Your Notion workspace export is complete.\n\nWorkspace: Personal Projects\nFormat: Markdown & CSV\nSize: 52.7 MB\nExpires: March 13, 2026\n\nDownload: https://notion.so/exports/download/xyz789abc123\n\nNotion",
+		"is_phishing": false
+	},
+	{
+		"from": "alerts@bankofamerica.com",
+		"subject": "Verify recent large purchase",
+		"content": "A large purchase was made with your Bank of America credit card.\n\nAmount: $1,847.99\nMerchant: Best Buy - Electronics\nLocation: Los Angeles, CA\nTime: Today at 2:34 PM\n\nDid you make this purchase? Verify:\nhttps://bankofamerica.transaction-verify.secure.net/confirm\n\nBank of America Fraud Alert",
+		"is_phishing": true
+	},
+	{
+		"from": "no-reply@discord.com",
+		"subject": "New login detected",
+		"content": "A new login to your Discord account was detected.\n\nDevice: Firefox on Windows\nLocation: Your approximate location\nTime: Just now\n\nIf this was you, no action needed. Otherwise, secure your account:\nhttps://discord.com/settings/account\n\nDiscord",
+		"is_phishing": false
+	},
+	{
+		"from": "support@google.com",
+		"subject": "Critical security alert for your Google Account",
+		"content": "Critical Security Alert\n\nSomeone just used your password to try to sign in to your account.\n\nEmail: yourname@gmail.com\nDevice: Android phone\nLocation: Mumbai, India\nTime: 45 minutes ago\n\nWe blocked this attempt. Review activity:\nhttps://google.com-security.account-review.net/activity\n\nGoogle Account Security",
+		"is_phishing": true
+	},
+	{
+		"from": "receipts@doordash.com",
+		"subject": "Your DoorDash order is on the way",
+		"content": "Your order from Chipotle is being prepared!\n\nOrder #: DD-8475934\nItems: Burrito Bowl, Chips & Guac\nTotal: $18.47\n\nEstimated delivery: 6:45 PM\nDriver: Alex (4.9★)\n\nTrack order: https://www.doordash.com/orders/8475934\n\nDoorDash",
+		"is_phishing": false
+	}
+]

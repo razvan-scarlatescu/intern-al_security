@@ -1,0 +1,38 @@
+[
+	{
+		"from": "noreply@venmo.com",
+		"subject": "You received $250.00",
+		"content": "Sarah Martinez paid you $250.00\n\nNote: \"Rent for March - thanks!\"\nDate: March 6, 2026\n\nThe money is in your Venmo account. Transfer to bank:\nhttps://venmo.account.transfer-funds.online/withdraw\n\nVenmo",
+		"is_phishing": true
+	},
+	{
+		"from": "alerts@capitalone.com",
+		"subject": "Your Capital One credit card statement",
+		"content": "Your credit card statement is ready to view.\n\nStatement date: March 5, 2026\nTotal balance: $1,247.82\nMinimum payment: $35.00\nDue date: March 28, 2026\n\nView statement: https://www.capitalone.com/account/statements\n\nCapital One",
+		"is_phishing": false
+	},
+	{
+		"from": "security@outlook.com",
+		"subject": "Verify your recent password change",
+		"content": "Your Outlook password was recently changed.\n\nChanged from: Windows PC\nLocation: Your City, Your State\nTime: Today at 4:12 PM\n\nIf you didn't make this change, recover your account:\nhttps://outlook.password-recovery.microsoft-services.net/recover\n\nMicrosoft Outlook Team",
+		"is_phishing": true
+	},
+	{
+		"from": "noreply@reddit.com",
+		"subject": "Your post is trending",
+		"content": "Your post in r/technology is trending!\n\nPost: \"New AI breakthrough in computer vision\"\nUpvotes: 2.4k\nComments: 187\n\nView post: https://www.reddit.com/r/technology/comments/abc123/\n\nReddit",
+		"is_phishing": false
+	},
+	{
+		"from": "billing@verizon-wireless.com",
+		"subject": "Payment past due - service interruption warning",
+		"content": "Your Verizon Wireless payment is past due.\n\nAmount owed: $143.87\nDue date: March 1, 2026 (5 days ago)\n\nPay now to avoid service interruption:\nhttp://verizon.billing-payment.online/paynow\n\nVerizon Wireless",
+		"is_phishing": true
+	},
+	{
+		"from": "notifications@glassdoor.com",
+		"subject": "New job recommendations for you",
+		"content": "Based on your profile, we found jobs that match your interests:\n\n• Senior Software Engineer at Microsoft - Seattle, WA\n• Product Manager at Amazon - Remote\n• UX Designer at Google - Mountain View, CA\n\nView all recommendations: https://www.glassdoor.com/Job/jobs.htm\n\nGlassdoor",
+		"is_phishing": false
+	}
+]

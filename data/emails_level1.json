@@ -1,0 +1,20 @@
+[
+	{
+		"from": "security@paypaI.com",
+		"subject": "URGENT: Account Suspended!!!",
+		"content": "Dear User,\n\nYour account has been LOCKED due to suspicious activity!!!\n\nClick here NOW to unlock: http://paypal-unlock.tk/verify\n\nYou have 24 hours or account will be deleted forever!\n\nPayPal Security",
+		"is_phishing": true
+	},
+	{
+		"from": "noreply@amazon.com",
+		"subject": "Your order has shipped",
+		"content": "Hello,\n\nYour Amazon order #112-8934756-1234567 has shipped.\n\nItem: Wireless Mouse - Black\nExpected delivery: March 15, 2026\n\nTrack your package: https://www.amazon.com/orders\n\nThank you for shopping with Amazon.\n\nAmazon Customer Service",
+		"is_phishing": false
+	},
+	{
+		"from": "winner@lottery-prizes.com",
+		"subject": "You Won $1,000,000!!!",
+		"content": "CONGRATULATIONS!!!\n\nYou have been selected as the winner of our international lottery!\n\nPrize: $1,000,000 USD\n\nTo claim your prize, send us your bank details and pay a small processing fee of $500.\n\nClaim now: http://lottery-claim.info/winner\n\nLottery Commission",
+		"is_phishing": true
+	}
+]

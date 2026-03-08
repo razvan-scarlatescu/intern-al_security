@@ -1,0 +1,178 @@
+[gd_scene load_steps=6 format=3 uid="uid://cs4y1iskfdhby"]
+
+[ext_resource type="Script" uid="uid://cyyj1rnefu3yf" path="res://scripts/email_scene.gd" id="1_m6qiq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m6qiq"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.98039216, 0.94509804, 0.5882353, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.09019608, 1, 1)
+expand_margin_left = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jjgsv"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_03g2u"]
+bg_color = Color(0.15686275, 0.654902, 0.27058825, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_og5mg"]
+bg_color = Color(1, 0, 0, 1)
+
+[node name="EmailScene" type="Node2D"]
+position = Vector2(0, 1)
+
+[node name="root" type="Control" parent="."]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 200.0
+offset_top = 300.0
+offset_right = 400.0
+offset_bottom = 500.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+script = ExtResource("1_m6qiq")
+
+[node name="Background" type="ColorRect" parent="root"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -317.14285
+offset_top = -454.28568
+offset_right = 1402.8572
+offset_bottom = 425.71436
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="root"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -274.2857
+offset_top = -425.7143
+offset_right = 1340.0
+offset_bottom = 391.42853
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EmailHeader" type="Panel" parent="root/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_m6qiq")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="root/VBoxContainer/EmailHeader"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.008
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.226264
+offset_right = 86.0
+offset_bottom = 2.8570023
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="From" type="Label" parent="root/VBoxContainer/EmailHeader/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 23
+text = " From: support@paypal.com"
+
+[node name="Subject" type="Label" parent="root/VBoxContainer/EmailHeader/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 23
+text = " Subject: Urgent account issue"
+
+[node name="EmailBody" type="Panel" parent="root/VBoxContainer"]
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_jjgsv")
+
+[node name="Content" type="RichTextLabel" parent="root/VBoxContainer/EmailBody"]
+layout_mode = 0
+offset_left = 7.142835
+offset_top = 28.857162
+offset_right = 473.14282
+offset_bottom = 70.85716
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/bold_font_size = 18
+theme_override_font_sizes/bold_italics_font_size = 18
+theme_override_font_sizes/italics_font_size = 18
+theme_override_font_sizes/mono_font_size = 18
+bbcode_enabled = true
+text = "Click here to verify your account"
+fit_content = true
+autowrap_mode = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="root/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_bottom = 15
+
+[node name="HBoxContainer" type="HBoxContainer" parent="root/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="EmailCount" type="Label" parent="root/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = " Email 3 / 5"
+
+[node name="Control" type="Control" parent="root/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ButtonAccept" type="Button" parent="root/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_03g2u")
+text = " ✓ ACCEPT "
+
+[node name="ButtonReject" type="Button" parent="root/VBoxContainer/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(100, 5)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_og5mg")
+text = " ✗ REJECT "
+
+[node name="Control2" type="Control" parent="root/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Score" type="Label" parent="root/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "Score: TODO"
+
+[node name="CurrentLevel" type="Label" parent="root/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "
+Level: TODO
+"
+
+[connection signal="pressed" from="root/VBoxContainer/MarginContainer/HBoxContainer/ButtonAccept" to="root" method="_on_button_accept_pressed"]
+[connection signal="pressed" from="root/VBoxContainer/MarginContainer/HBoxContainer/ButtonReject" to="root" method="_on_button_reject_pressed"]

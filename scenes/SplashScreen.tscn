@@ -1,0 +1,50 @@
+[gd_scene load_steps=4 format=3 uid="uid://dh7x1jdt1qyik"]
+
+[ext_resource type="Texture2D" uid="uid://yj24elqwdn8x" path="res://assets/homepage.svg" id="1_wxot6"]
+[ext_resource type="Script" uid="uid://dxa2rkh0msw01" path="res://scripts/splashscreen.gd" id="2_l2g8s"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l2g8s"]
+
+[node name="SplashScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.024
+anchor_bottom = 1.0250001
+offset_left = -4.0
+offset_top = 4.0
+offset_right = -34.720093
+offset_bottom = -14.000061
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_wxot6")
+script = ExtResource("2_l2g8s")
+
+[node name="CentralPanel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -22.0
+offset_right = -22.0
+grow_horizontal = 2
+
+[node name="TitleLabel" type="Label" parent="CentralPanel"]
+layout_mode = 0
+offset_left = -299.0
+offset_top = 43.0
+offset_right = 357.0
+offset_bottom = 152.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 30
+theme_override_font_sizes/font_size = 79
+theme_override_styles/normal = SubResource("StyleBoxEmpty_l2g8s")
+text = "Intern-al Security"

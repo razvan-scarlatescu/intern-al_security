@@ -1,0 +1,26 @@
+[
+	{
+		"from": "security@apple-support.net",
+		"subject": "Apple ID Security Alert",
+		"content": "Hello,\n\nWe noticed a new sign-in to your Apple ID from an unknown device.\n\nDevice: Windows PC\nLocation: Beijing, China\nTime: Today at 3:42 AM\n\nIf this wasn't you, secure your account:\nhttps://appleid.apple.verify-security.net/signin\n\nApple Security Team",
+		"is_phishing": true
+	},
+	{
+		"from": "noreply@spotify.com",
+		"subject": "Your Premium subscription will renew soon",
+		"content": "Hi,\n\nYour Spotify Premium subscription will automatically renew on March 10, 2026.\n\nPlan: Individual Premium\nPrice: $10.99/month\nPayment method: Visa ending in 4532\n\nManage subscription: https://www.spotify.com/account/subscription/\n\nEnjoy your music!\n\nSpotify",
+		"is_phishing": false
+	},
+	{
+		"from": "noreply@netflix.com",
+		"subject": "Payment Issue - Action Required",
+		"content": "We had trouble processing your payment for Netflix.\n\nYour account will be suspended in 24 hours unless you update your payment information.\n\nUpdate now: http://netflix-billing.online/update\n\nNetflix Billing Team",
+		"is_phishing": true
+	},
+	{
+		"from": "receipts@uber.com",
+		"subject": "Your Uber receipt",
+		"content": "Thanks for riding with Uber!\n\nTrip on March 5, 2026 at 6:15 PM\nFrom: 234 Market Street\nTo: 567 Oak Avenue\n\nFare: $23.50\nDriver: Michael (4.95★)\n\nPayment: Mastercard ****8821\n\nView receipt: https://www.uber.com/receipts/trip-987654\n\nUber",
+		"is_phishing": false
+	}
+]

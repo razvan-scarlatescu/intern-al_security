@@ -1,0 +1,20 @@
+[
+	{
+		"from": "support@micros0ft.com",
+		"subject": "Your Windows License Expired",
+		"content": "Dear Customer,\n\nYour Windows license has expired. Your computer will stop working in 48 hours.\n\nRenew immediately: http://windows-renew.net/activate\n\nPrice: $99.99\n\nMicrosoft Support Team",
+		"is_phishing": true
+	},
+	{
+		"from": "notifications@linkedin.com",
+		"subject": "You have 3 new connection requests",
+		"content": "Hi there,\n\nYou have 3 new connection requests on LinkedIn:\n\n• Sarah Martinez, Marketing Manager\n• John Chen, Software Engineer\n• Lisa Anderson, HR Director\n\nView all requests: https://www.linkedin.com/mynetwork/\n\nLinkedIn",
+		"is_phishing": false
+	},
+	{
+		"from": "admin@your-bank-security.com",
+		"subject": "Confirm Your Identity NOW",
+		"content": "URGENT SECURITY ALERT\n\nWe detected unauthorized access to your account from Russia.\n\nIf this wasn't you, confirm your identity immediately:\nhttp://bank-verify.online/secure\n\nAccount will be frozen in 2 hours.\n\nBank Security Department",
+		"is_phishing": true
+	}
+]

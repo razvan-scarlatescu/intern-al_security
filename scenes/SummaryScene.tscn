@@ -1,0 +1,222 @@
+[gd_scene load_steps=11 format=3 uid="uid://bfglybxa7nujr"]
+
+[ext_resource type="Script" uid="uid://c3nbl5k3dttw5" path="res://scripts/summary.gd" id="1_j3uf5"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l3cpe"]
+bg_color = Color(0.29803923, 0.6862745, 0.3137255, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j3uf5"]
+bg_color = Color(0.9411765, 0.9411765, 0.9411765, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kplcb"]
+bg_color = Color(1, 0.9764706, 0.76862746, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.9843137, 0.7529412, 0.1764706, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qhlys"]
+bg_color = Color(0.45882353, 0.45882353, 0.45882353, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rx3t8"]
+bg_color = Color(0.38039216, 0.38039216, 0.38039216, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d7rul"]
+bg_color = Color(0.61960787, 0.61960787, 0.61960787, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gvhri"]
+bg_color = Color(0.29803923, 0.6862745, 0.3137255, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pu8hp"]
+bg_color = Color(0.21960784, 0.5568628, 0.23529412, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_44dgg"]
+bg_color = Color(0.4, 0.73333335, 0.41568628, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="SummaryScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_j3uf5")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.9607843, 0.9607843, 0.9607843, 1)
+
+[node name="MainContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -443.0
+offset_top = -509.0
+offset_right = 439.0
+offset_bottom = 585.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="HeaderPanel" type="Panel" parent="MainContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_l3cpe")
+
+[node name="HeaderLabel" type="Label" parent="MainContainer/HeaderPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "Level Complete!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResultsPanel" type="Panel" parent="MainContainer"]
+custom_minimum_size = Vector2(0, 250)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_j3uf5")
+
+[node name="ResultsContainer" type="VBoxContainer" parent="MainContainer/ResultsPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="MainContainer/ResultsPanel/ResultsContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.2, 0.4, 1)
+theme_override_font_sizes/font_size = 36
+text = "Your Score: 0/0"
+horizontal_alignment = 1
+
+[node name="CorrectLabel" type="Label" parent="MainContainer/ResultsPanel/ResultsContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.29803923, 0.6862745, 0.3137255, 1)
+theme_override_font_sizes/font_size = 24
+text = "✓ Correct: 0"
+horizontal_alignment = 1
+
+[node name="WrongLabel" type="Label" parent="MainContainer/ResultsPanel/ResultsContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95686275, 0.2627451, 0.21176471, 1)
+theme_override_font_sizes/font_size = 24
+text = "✗ Wrong: 0"
+horizontal_alignment = 1
+
+[node name="TipsPanel" type="Panel" parent="MainContainer"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_kplcb")
+
+[node name="TipsContainer" type="VBoxContainer" parent="MainContainer/TipsPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 31.0
+offset_right = -3.0
+offset_bottom = 19.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="TipsTitle" type="Label" parent="MainContainer/TipsPanel/TipsContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9607843, 0.4862745, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Phishing Detection Tip:"
+horizontal_alignment = 1
+
+[node name="TipText" type="Label" parent="MainContainer/TipsPanel/TipsContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.2, 0.2, 0.2, 1)
+theme_override_font_sizes/font_size = 21
+text = "Phishing emails often create a sense of urgency to pressure you into quick action."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ButtonContainer" type="HBoxContainer" parent="MainContainer"]
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="BackButton" type="Button" parent="MainContainer/ButtonContainer"]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_qhlys")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rx3t8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d7rul")
+text = "Back to Menu"
+
+[node name="NextLevelButton" type="Button" parent="MainContainer/ButtonContainer"]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_gvhri")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pu8hp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_44dgg")
+text = "➡️ Next Level"

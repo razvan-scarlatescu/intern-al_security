@@ -1,0 +1,32 @@
+[
+	{
+		"from": "noreply@paypal.com",
+		"subject": "Unusual payment activity detected",
+		"content": "We noticed unusual activity on your PayPal account.\n\nRecent transaction:\nAmount: $847.00\nMerchant: Electronics Store International\nLocation: Hong Kong\n\nIf you didn't authorize this, secure your account:\nhttps://paypal.com-security.verification.net/disputes\n\nPayPal Security Center",
+		"is_phishing": true
+	},
+	{
+		"from": "alerts@wellsfargo.com",
+		"subject": "Your Wells Fargo credit card statement is ready",
+		"content": "Your monthly credit card statement is now available.\n\nStatement period: Feb 6 - Mar 5, 2026\nMinimum payment: $85.00\nPayment due: March 25, 2026\n\nView statement: https://www.wellsfargo.com/statements\n\nWells Fargo",
+		"is_phishing": false
+	},
+	{
+		"from": "no-reply@amazonprime.com",
+		"subject": "Your Prime membership auto-renewal failed",
+		"content": "We couldn't process your payment for Amazon Prime.\n\nYour membership benefits will be suspended unless you update your payment method within 48 hours.\n\nUpdate payment: http://amazon.com-prime.billing-update.net/payment\n\nAmazon Prime",
+		"is_phishing": true
+	},
+	{
+		"from": "noreply@slack.com",
+		"subject": "You were mentioned in #marketing",
+		"content": "Sarah Johnson mentioned you in #marketing:\n\n\"@yourname can you review the Q2 campaign proposal by Friday?\"\n\nView message: https://yourworkspace.slack.com/archives/C123ABC/p1234567890\n\nSlack",
+		"is_phishing": false
+	},
+	{
+		"from": "notifications@twitter.com",
+		"subject": "Verify your Twitter account to keep it active",
+		"content": "Twitter is updating security policies. All accounts must be verified.\n\nYour account will be deactivated if not verified within 72 hours.\n\nVerify now: https://twitter.com.account-verification.online/verify\n\nTwitter Security",
+		"is_phishing": true
+	}
+]

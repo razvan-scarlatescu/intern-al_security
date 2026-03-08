@@ -1,0 +1,32 @@
+[
+  {
+	"from": "noreply@amazon.com",
+	"subject": "Action required: Confirm your recent order",
+	"content": "Hello,\n\nWe need to confirm an unusual order placed on your account:\n\nOrder: iPhone 15 Pro Max (x2)\nTotal: $2,398.00\nShipping to: 789 Unknown Street, Miami FL\n\nThis order will ship in 24 hours unless you confirm or cancel:\nhttps://amazon.com-orders.secure-site.net/confirm/order-98234\n\nDidn't place this order? Cancel immediately to avoid charges.\n\nAmazon Order Verification",
+	"is_phishing": true
+  },
+  {
+	"from": "notifications@trello.com",
+	"subject": "You were added to 'Q1 Marketing Campaign'",
+	"content": "Hi,\n\nSarah Martinez added you to the Trello board 'Q1 Marketing Campaign'.\n\nBoard: Q1 Marketing Campaign\nWorkspace: Marketing Team\n\nYou can now view and edit this board.\n\nView board: https://trello.com/b/aBc123/q1-marketing-campaign\n\nTrello",
+	"is_phishing": false
+  },
+  {
+	"from": "security@google.com",
+	"subject": "Critical security alert",
+	"content": "Critical Security Alert\n\nSomeone just used your password to try to sign in to your Google Account.\n\nEmail: yourname@gmail.com\nDevice: iPhone 12\nLocation: Lagos, Nigeria\nTime: 20 minutes ago\n\nWe prevented the sign-in. Review your account activity:\nhttps://google.com/security-checkup\n\nChange your password immediately if you don't recognize this activity.\n\nGoogle Account Team",
+	"is_phishing": false
+  },
+  {
+	"from": "verify@paypal.com",
+	"subject": "You sent $450.00 to Alex Johnson",
+	"content": "You sent a payment\n\nAmount: $450.00 USD\nTo: Alex Johnson (alexj2847@email.com)\nFor: Services rendered\nTransaction ID: 8YH45920KL394857V\nDate: Feb 6, 2026\n\nDon't recognize this payment? You have 180 days to dispute:\nhttps://paypal.com-resolution-center.com/dispute/8YH45920KL394857V\n\nPayPal",
+	"is_phishing": true
+  },
+  {
+	"from": "team@notion.so",
+	"subject": "Your Notion workspace export is ready",
+	"content": "Hi there!\n\nYour workspace export is ready to download.\n\nWorkspace: Personal Projects\nExport format: Markdown & CSV\nFile size: 45.3 MB\nExpires: February 13, 2026\n\nDownload export: https://notion.so/exports/download/abc123xyz\n\nNotion Team",
+	"is_phishing": false
+  }
+]
